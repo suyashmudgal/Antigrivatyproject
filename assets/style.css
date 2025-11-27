@@ -1,0 +1,54 @@
+/* Global Styles */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Sidebar Styling */
+[data-testid="stSidebar"] {
+    background-color: #262730;
+    border-right: 1px solid #333;
+}
+
+/* Metric Cards */
+.metric-card {
+    background-color: #1E1E1E;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    border: 1px solid #333;
+    transition: transform 0.2s;
+}
+
+.metric-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+/* Headers */
+h1, h2, h3 {
+    color: #FAFAFA !important;
+}
+
+/* Buttons */
+.stButton>button {
+    width: 100%;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.stButton>button:hover {
+    transform: scale(1.02);
+}
+
+/* Dataframes */
+[data-testid="stDataFrame"] {
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+/* Expanders */
+.streamlit-expanderHeader {
+    background-color: #1E1E1E;
+    border-radius: 8px;
+}
